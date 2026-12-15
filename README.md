@@ -1,23 +1,14 @@
 # These Demons of Mine
 
-A 3D action-platformer where you fight anxiety, stress and fear made flesh.
-Made in three weeks at Futuregames by a 12-person team.
+3D action platformer about fighting your own anxiety, stress and fear.
+Made in three weeks at Futuregames by a team of 12, I was the only programmer.
 
-- **Play:** [futuregames.itch.io/thesedemonsofmine](https://futuregames.itch.io/thesedemonsofmine)
-- **Engine:** Unity 6 (6000.2.9f1), C#
-- **My role:** the team's only programmer — enemy AI, plus help with the UI and menus
+Unity 6 (6000.2.9f1), C#. You can play it on [itch.io](https://futuregames.itch.io/thesedemonsofmine).
 
-## Enemies
+I worked mostly on the enemies and also helped with the UI and menus:
 
-- **Fear** — ambushes the player from decoy portals and strikes with a scythe; a parry pulls it into melee. [`Assets/Scripts/Fear`](Assets/Scripts/Fear)
-- **Stress** — splits into a swarm of eight copies that wait for each other and attack as one wave. [`Assets/Scripts/Stress`](Assets/Scripts/Stress)
-- **Slime** — grows while it chases the player, punches and grabs. [`Assets/Scripts/Slime`](Assets/Scripts/Slime)
-- [`AIManager.cs`](Assets/Scripts/AIManager.cs) tells every enemy whom to chase.
+- Fear hides behind fake portals and attacks with a scythe (`Assets/Scripts/Fear`)
+- Stress splits into eight copies that attack together (`Assets/Scripts/Stress`)
+- Slime grows while it chases the player, punches and grabs (`Assets/Scripts/Slime`)
 
-## Other code
-
-- Player: [`Assets/Scripts/Player`](Assets/Scripts/Player)
-- Camera: [`Assets/Scripts/Camera`](Assets/Scripts/Camera)
-- Menus and HUD: [`Assets/Scripts/UI`](Assets/Scripts/UI)
-
-Large assets (scenes, textures, audio, models) are stored with Git LFS.
+The big files are in Git LFS.
