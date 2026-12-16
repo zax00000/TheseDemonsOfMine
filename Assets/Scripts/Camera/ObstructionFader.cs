@@ -23,7 +23,7 @@ public class ObstructionFader : MonoBehaviour
     {
         if (player == null) return;
 
-        // 🧹 Clean up destroyed or invalid objects
+        // remove destroyed objects
         List<Renderer> cleanupList = new();
         foreach (var kvp in fadedObjects)
         {

@@ -266,7 +266,7 @@ private IEnumerator RepathAfterTeleport()
 
     public void PlayStepSound()
     {
-        int index = Random.Range(0, 2); // ✅ Fix: upper bound is exclusive
+        int index = Random.Range(0, 2);
         if (index == 0) step1Source?.Play();
         else step2Source?.Play();
     }

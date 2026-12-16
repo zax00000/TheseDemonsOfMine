@@ -31,7 +31,7 @@ public class CameraFollow : MonoBehaviour
     {
         if (target == null) return;
 
-        // 🧠 Detect Z movement direction
+        // check Z direction
         float zVelocity = target.position.z - previousTargetPosition.z;
         float targetSideOffsetZ = 0f;
 

@@ -1,5 +1,7 @@
 # These Demons of Mine
 
+![These Demons of Mine](screenshots/01.jpg)
+
 3D action platformer about fighting your own anxiety, stress and fear.
 Made in three weeks at Futuregames by a team of 12, I was the only programmer.
 
@@ -12,3 +14,5 @@ I worked mostly on the enemies and also helped with the UI and menus:
 - Slime grows while it chases the player, punches and grabs (`Assets/Scripts/Slime`)
 
 The big files are in Git LFS.
+
+![These Demons of Mine](screenshots/02.jpg)

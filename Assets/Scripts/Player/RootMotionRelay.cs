@@ -24,7 +24,7 @@ public class RootMotionRelay : MonoBehaviour
 
             Vector3 velocity = deltaPosition / Time.deltaTime;
 
-            // ✅ Correct gravity preservation
+            // keep gravity
             velocity.y = rb.linearVelocity.y;
 
             sword.ApplyRootMotionFromChild(velocity * Time.deltaTime, deltaRotation);
